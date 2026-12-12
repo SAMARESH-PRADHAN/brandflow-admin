@@ -163,6 +163,7 @@ export type SalesAgent = {
   bankAccountNumber?: string;
   bankIfsc?: string;
   bankName?: string;
+  qrCodeUrl?: string;
 };
 export type Agent = {
   id: string;

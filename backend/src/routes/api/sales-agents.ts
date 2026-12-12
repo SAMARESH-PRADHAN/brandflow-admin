@@ -76,8 +76,8 @@ salesAgentRoutes.post("/", rateLimit(10, 60000), async (c) => {
 
   await execute(
     `INSERT INTO sales_agents (id, code, share_token, name, phone, email, address, status, join_date, pan_number, aadhaar_number,
-     bank_account_name, bank_account_number, bank_ifsc, bank_name)
-     VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15)`,
+     bank_account_name, bank_account_number, bank_ifsc, bank_name, qr_code_url)
+     VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16)`,
     [
       id,
       code,
@@ -94,6 +94,7 @@ salesAgentRoutes.post("/", rateLimit(10, 60000), async (c) => {
     body.bankAccountNumber ?? "",
     body.bankIfsc ?? "",
     body.bankName ?? "",
+    body.qrCodeUrl ?? "",
     ],
   );
 
@@ -130,6 +131,7 @@ salesAgentRoutes.patch("/:id", async (c) => {
   bankAccountNumber: "bank_account_number",
   bankIfsc: "bank_ifsc",
   bankName: "bank_name",
+  qrCodeUrl: "qr_code_url",
   });
 
    if (body.payoutStatus !== undefined) {

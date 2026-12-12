@@ -172,6 +172,7 @@ payoutUpdatedAt: row.payout_updated_at
     bankAccountNumber: (row.bank_account_number as string) ?? "",
     bankIfsc: (row.bank_ifsc as string) ?? "",
     bankName: (row.bank_name as string) ?? "",
+    qrCodeUrl: (row.qr_code_url as string) ?? "",
   };
 }
 
