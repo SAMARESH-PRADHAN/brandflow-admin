@@ -40,29 +40,29 @@ export const CATALOG_TAXONOMY: TaxCategory[] = [
     premium: ["All Over Printed Jersey", "Front Printed Jersey", "Front & Back Printed Jersey"],
   },
   {
-    name: "Custom Premium Polo T-Shirt",
+    name: "Custom Polyester Polo T-Shirt",
     hasTiers: true,
     regular: [
-      "Spun Matty 240 GSM", "Spun Matty 220 GSM", "Dotnet Polyester 180 GSM",
-      "Dotnet Polyester 160 GSM", "Dotnet Polyester 120 GSM",
-      "Nirmal Net Polyester 120 GSM", "Kohili Net Polyester 120 GSM",
+      "240 GSM Spun Matty Polo T-Shirts", "220 GSM Spun Matty Polo T-Shirts", "180 GSM Dot Knit Polo T-Shirts",
+      "160 GSM Dot Knit Polo T-Shirts", "120 GSM Dot Knit Polo T-Shirts",
+      "120 GSM Nirmal Knit Polo T-Shirts", "120 GSM Kohili Knit Plo T-Shirts",
     ],
     premium: [
-      "240 GSM Cotton Polo T-Shirts", "240 GSM Polycotton Polo T-Shirts", "240 GSM CP Polo T-Shirts",
+      "180 GSM Reebookknit Polo T-Shirts", "180 GSM Footbalknit Polo T-Shirts", "170 GSM Jacquard Knit Polo T-Shirts",
       "240 GSM Spun Polo T-Shirts (Polyester)", "180 GSM Techno Matty Polo T-Shirts (Premium Polyster)",
       "180 GSM SAP Matty Polo T-Shirts (Premium Polyester)", "180 GSM Dotnet Polo T-Shirts (Polyester)",
-      "170 GSM Nirmal Net Polo T-Shirts (Polyester)",
+      "170 GSM Nirmal Net Polo T-Shirts (Polyester)","180 GSM Swiss Knit Polo T-Shirts", "180 GSM Techno Matty Melange Polo T-Shirts", "180 GSM Kohili Knit Polo T-Shirts",
     ],
   },
   {
-    name: "Corporate Wear",
+    name: "Custom Premium Cotton Polo T-Shirt",
     hasTiers: true,
     regular: [
       "Spun Collar Neck T-Shirts", "Cut & Sew Collar Neck T-Shirts", "Corporate Economy Collar Neck T-Shirts",
       "Construction Grey Collar Neck T-Shirts", "Marketing Collar Neck T-Shirts", "Petrol Pump Collar Neck T-Shirts",
       "Conference Collar Neck T-Shirts", "Gym Collar Neck T-Shirts", "Hotel Collar Neck T-Shirts",
       "NGO Collar Neck T-Shirts", "Dotnet Yoga White Collar Neck T-Shirts", "Festival Group Collar Neck T-Shirts",
-      "Ranglan Collar Neck T-Shirts", "220 GSM Spun Matty Reflective Collar Neck T-shirts",
+      "Ranglan Collar Neck T-Shirts", "220 GSM Spun Matty Reflective Collar Neck T-shirts"
     ],
     premium: [
       "Cotton Conference Collar Neck T-Shirts", "Logistic Collar Neck T-Shirts", "Drifit SAP Matty Collar Neck T-Shirts",
@@ -70,6 +70,8 @@ export const CATALOG_TAXONOMY: TaxCategory[] = [
       "Architech Collar Neck T-Shirts", "Youth Group Red Collar Neck T-Shirts", "Alumini Group Collar Neck T-Shirts",
       "Trade House Collar Neck T-Shirts", "SAP Matty White Collar Neck T-Shirts", "Cut & Sew Chain Collar Neck T-Shirts",
       "Festival Group Collar Neck T-Shirts", "SAP Matty Ranglan Collar Neck T-Shirts", "240 GSM PC Matty Reflective Collar Neck T-shirts",
+      "Cotton Matty Plain Polo T-Shirts",
+      "Polycotton Matty Plain Polo T-Shirts", "CP Matty Plain Polo T-Shirts"
     ],
   },
   {

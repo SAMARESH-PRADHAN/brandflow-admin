@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Plus, Pencil, Trash2, Eye } from "lucide-react";
+import { Plus, Pencil, Trash2, Eye, MessageCircle } from "lucide-react";
 import { PageShell } from "@/components/admin/page-shell";
 import { DataTable, exportCsv, type Column } from "@/components/admin/data-table";
 import { StatusBadge } from "@/components/admin/status-badge";
@@ -25,7 +25,33 @@ function AgentsPage() {
 
   const openNew = () => { setEditing(null); setF({ code: "", name: "", phone: "", email: "", address: "", status: "Active", joinDate: new Date().toISOString().slice(0, 10) }); setOpen(true); };
   const openEdit = (a: Agent) => { setEditing(a); setF(a); setOpen(true); };
+const STOREFRONT_URL =
+  (import.meta.env.VITE_STOREFRONT_URL as string | undefined)?.replace(/\/$/, "") ||
+  "https://arrheniux.com";
 
+function buildB2BWhatsAppMessage(agent: Agent) {
+  const code = agent.code ?? "";
+  return (
+    `Welcome to Arrheniux B2B Agent Programme 👋\n\n` +
+    `Dear ${agent.name},\n\n` +
+    `Your Agent Code (long-press to copy):\n` +
+    `${code}\n\n` +
+    `Website: ${STOREFRONT_URL}\n\n` +
+    `Please keep your Agent Code private.\n` +
+    `Thank you,\nTeam Arrheniux`
+  );
+}
+
+function openB2BAgentWhatsApp(agent: Agent) {
+  const phone = (agent.phone || "").replace(/\D/g, "");
+  if (!phone) {
+    toast.error("Agent phone number missing");
+    return;
+  }
+  const full = phone.length === 10 ? `91${phone}` : phone;
+  const url = `https://wa.me/${full}?text=${encodeURIComponent(buildB2BWhatsAppMessage(agent))}`;
+  window.open(url, "_blank", "noopener,noreferrer");
+}
   const cols: Column<Agent>[] = [
     { key: "name", header: "Agent", render: (a) => (
       <div className="flex items-center gap-3">
@@ -42,6 +68,15 @@ function AgentsPage() {
       <div className="flex justify-end gap-1">
         <Button size="icon" variant="ghost" className="h-8 w-8" onClick={() => setViewing(a)}><Eye className="h-4 w-4" /></Button>
         <Button size="icon" variant="ghost" className="h-8 w-8" onClick={() => openEdit(a)}><Pencil className="h-4 w-4" /></Button>
+        <Button
+  size="icon"
+  variant="ghost"
+  className="h-8 w-8 text-emerald-600"
+  title="WhatsApp agent"
+  onClick={() => openB2BAgentWhatsApp(a)}
+>
+  <MessageCircle className="h-4 w-4" />
+</Button>
         <ConfirmButton trigger={<Button size="icon" variant="ghost" className="h-8 w-8 text-destructive"><Trash2 className="h-4 w-4" /></Button>}
           onConfirm={async () => {
             try {

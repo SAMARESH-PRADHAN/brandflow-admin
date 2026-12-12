@@ -18,6 +18,7 @@ const ALLOWED_FOLDERS = new Set([
   "orders",
   "reviews",
   "uploads",
+  "sales-agents",
 ]);
 
 function requireR2() {
