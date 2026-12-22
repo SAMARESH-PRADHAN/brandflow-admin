@@ -22,7 +22,7 @@ export const B2B_SUBCATEGORY_NAMES = [
 ] as const;
 export const CATALOG_TAXONOMY: TaxCategory[] = [
   {
-    name: "Custom Oversized T-Shirts",
+    name: "Custom Oversize T-Shirts",
     hasTiers: true,
     regular: ["Polycotton Oversize T-Shirts"],
     premium: ["Cotton Oversized T-Shirts", "Terry / Loopnet Oversized T-Shirts"],
