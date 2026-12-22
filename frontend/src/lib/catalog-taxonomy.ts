@@ -45,7 +45,7 @@ export const CATALOG_TAXONOMY: TaxCategory[] = [
     regular: [
       "240 GSM Spun Matty Polo T-Shirts", "220 GSM Spun Matty Polo T-Shirts", "180 GSM Dot Knit Polo T-Shirts",
       "160 GSM Dot Knit Polo T-Shirts", "120 GSM Dot Knit Polo T-Shirts",
-      "120 GSM Nirmal Knit Polo T-Shirts", "120 GSM Kohili Knit Plo T-Shirts",
+      "120 GSM Nirmal Knit Polo T-Shirts", "120 GSM Kohili Knit Polo T-Shirts",
     ],
     premium: [
       "180 GSM Reebookknit Polo T-Shirts", "180 GSM Footbalknit Polo T-Shirts", "170 GSM Jacquard Knit Polo T-Shirts",
